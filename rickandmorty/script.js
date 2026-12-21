@@ -1,7 +1,7 @@
 const API_URL = "https://rickandmortyapi.com/api/character"
 const REQUEST_TIMEOUT_MS = 12000
 
-const container = document.getElementById("personagens-container")
+const container = document.getElementById("cards-grid")
 
 let activeRequestId = 0
 let activeController = null
@@ -80,11 +80,11 @@ const createCard = (personagem) => {
         </div>
         <h2 class="text-[24px] font-bold leading-[normal]">${escapeHtml(name)}</h2>
         <div class="flex items-center gap-[5px]">
-            <img src="./assets/img/iconAlien.svg" alt="" aria-hidden="true">
+            <img src="./assets/img/icon-alien.svg" alt="" aria-hidden="true">
             <p>${escapeHtml(species)}</p>
         </div>
         <div class="flex items-center gap-[5px]">
-            <img src="./assets/img/Vector.svg" alt="" aria-hidden="true">
+            <img src="./assets/img/vector.svg" alt="" aria-hidden="true">
             <p>${escapeHtml(status)}</p>
         </div>
         <div class="flex items-center gap-[5px]">

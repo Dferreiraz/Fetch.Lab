@@ -1,8 +1,4 @@
-# Fetch.Lab
-
-<h1 align="center">
-  🌐 Fetch.Lab
-</h1>
+# 🌐 Fetch.Lab
 
 <p align="center">
   <strong>Laboratório de Consumo de APIs REST com JavaScript</strong><br>
@@ -77,6 +73,7 @@ Além das aplicações individuais, o repositório possui uma página principal 
 - **Modo de demonstração no Jujutsu Kaisen** quando a API não responde.
 - **Layout responsivo** com Tailwind CSS, sem overflow horizontal em desktop, tablet e mobile.
 - **Acessibilidade básica**: navegação por teclado, foco visível, `aria-current`, `role="status"`/`role="alert"` e link de salto na home.
+- **Prova visual completa** com screenshots de sucesso, erro, retry, modo demo e fallback de imagem.
 
 ### 🧯 Tratamento de erros e imagens
 
@@ -93,6 +90,32 @@ Os quatro projetos compartilham o mesmo contrato de estados, sem unificar os nor
 Valores ausentes são tratados antes de chegar ao DOM: `escapeHtml` protege todo texto dinâmico, `textOr` lida com nulos e arrays, e campos vazios recebem rótulos de indisponibilidade.
 
 Cada projeto tem um README próprio com os detalhes da sua integração. O Jujutsu Kaisen, em especial, mantém um modo de demonstração documentado em [`jujutsukaisen/README.md`](./jujutsukaisen/README.md).
+
+---
+
+## 📸 Demonstração
+
+### Home
+![Home](./docs/screenshots/home-desktop.png)
+
+### Projetos em ação
+
+| Dragon Ball | Naruto | Rick and Morty |
+|---|---|---|
+| ![Dragon Ball](./docs/screenshots/dragonball-grid.png) | ![Naruto](./docs/screenshots/naruto-grid.png) | ![Rick and Morty](./docs/screenshots/rickandmorty-grid.png) |
+| 58 personagens renderizados | Grid responsivo | Tratamento de campos ausentes |
+
+### Resiliência em ação
+
+| Jujutsu Kaisen (modo demo) | Jujutsu Kaisen (erro com retry) | Dragon Ball (fallback de imagem) |
+|---|---|---|
+| ![JJK Demo](./docs/screenshots/jujutsukaisen-demo.png) | ![JJK Error](./docs/screenshots/jujutsukaisen-error-retry.png) | ![DB Fallback](./docs/screenshots/dragonball-fallback.png) |
+| API fora do ar → dados fictícios | Erro de rede → botão de retry | Imagem falha → iniciais do personagem |
+
+> **Nota sobre o Jujutsu Kaisen:** A API original (Jikan para Jujutsu Kaisen) saiu do ar.
+> O modo de demonstração foi ativado automaticamente, provando que o tratamento de falhas
+> funciona em cenários reais. Os dados exibidos são fictícios, mas a interface é idêntica
+> à que seria renderizada com a API ativa.
 
 ---
 
@@ -201,31 +224,42 @@ Fetch.Lab/
 │
 ├── index.html
 ├── README.md
-│
-├── naruto/
+├── LICENSE
+├── .gitignore
+├── docs/
+│   └── screenshots/
+│       ├── home-desktop.png
+│       ├── dragonball-grid.png
+│       ├── dragonball-fallback.png
+│       ├── jujutsukaisen-demo.png
+│       ├── jujutsukaisen-error-retry.png
+│       ├── naruto-grid.png
+│       └── rickandmorty-grid.png
+├── dragonball/
 │   ├── index.html
-│   ├── scripts.js
-│   └── assets/
-│
+│   ├── README.md
+│   ├── script.js
+│   └── assets/img/
 ├── jujutsukaisen/
 │   ├── index.html
-│   ├── scripts.js
-│   └── assets/
-│
-├── rickandmorty/
-│   ├── index.html
+│   ├── README.md
 │   ├── script.js
-│   └── assets/
-│
-└── dragonball/
+│   └── assets/img/
+├── naruto/
+│   ├── index.html
+│   ├── README.md
+│   ├── script.js
+│   └── assets/img/
+└── rickandmorty/
     ├── index.html
+    ├── README.md
     ├── script.js
-    └── assets/
+    └── assets/img/
 ```
 
 A estrutura é **Tailwind-only**: não há folhas de estilo próprias. Cada `index.html` carrega o Tailwind Play CDN e declara um `tailwind.config` inline com as cores, famílias tipográficas, sombras e animações da sua identidade. O restante da apresentação usa utilities diretamente nas classes dos elementos.
 
-O JavaScript permanece em arquivos separados (`scripts.js` / `script.js`) e cuida apenas de dados, eventos e renderização — os cards criados dinamicamente recebem classes Tailwind no próprio `innerHTML`.
+O JavaScript permanece em arquivos separados (`script.js`) e cuida apenas de dados, eventos e renderização — os cards criados dinamicamente recebem classes Tailwind no próprio `innerHTML`.
 
 Essa estrutura permite desenvolver, testar e evoluir cada projeto de forma independente dentro do mesmo repositório.
 

@@ -1,7 +1,7 @@
 const API_URL = "https://dragonball-api.com/api/characters?limit=58"
 const REQUEST_TIMEOUT_MS = 15000
 
-const container = document.getElementById("personagens-container")
+const container = document.getElementById("cards-grid")
 
 let activeRequestId = 0
 let activeController = null
