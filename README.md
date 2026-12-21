@@ -53,7 +53,7 @@ A proposta é avançar dos fundamentos da lógica de programação para aplicaç
 
 ## 🚀 Projetos
 
-O laboratório reúne seis aplicações independentes, cada uma utilizando uma API temática para praticar diferentes aspectos do desenvolvimento Front-End.
+O laboratório reúne sete aplicações independentes, cada uma utilizando uma API temática para praticar diferentes aspectos do desenvolvimento Front-End.
 
 | Projeto | API utilizada | Conceitos principais | Acessar |
 |---|---|---|---|
@@ -63,15 +63,16 @@ O laboratório reúne seis aplicações independentes, cada uma utilizando uma A
 | **Rick and Morty** | Rick and Morty API | Manipulação de objetos aninhados e tratamento de campos ausentes. | [Abrir projeto](./rickandmorty/) |
 | **DC Universe** | Superhero API (DC Comics) | Filtragem, ordenação e renderização de mais de 150 personagens DC. | [Abrir projeto](./dc-universe/) |
 | **Marvel Universe** | Superhero API (Marvel Comics) | Filtragem, ordenação e renderização de mais de 250 personagens Marvel. | [Abrir projeto](./marvel-universe/) |
+| **Omnitrix Database** | Ben 10 Fandom API (MediaWiki) | Busca textual, paginação e thumbnails com fallback. | [Abrir projeto](./omnitrix-db/) |
 
 Além das aplicações individuais, o repositório possui uma página principal que reúne os projetos em cards temáticos, facilitando a navegação pelo laboratório.
 
 ### ⚙️ Funcionalidades principais
 
-- **Sete páginas independentes** (home + seis projetos) com URLs próprias e navegação entre elas.
+- **Oito páginas independentes** (home + sete projetos) com URLs próprias e navegação entre elas.
 - **Consumo de APIs REST** com `fetch`, `async/await` e renderização dinâmica de cards.
 - **Estados de carregamento, erro, vazio e nova tentativa** em todos os projetos.
-- **Timeout explícito** para evitar espera indefinida (12 s em Naruto, Jujutsu Kaisen, Rick and Morty, DC Universe e Marvel Universe; 15 s em Dragon Ball).
+- **Timeout explícito** para evitar espera indefinida (12 s em Naruto, Jujutsu Kaisen, Rick and Morty, DC Universe, Marvel Universe e Omnitrix Database; 15 s em Dragon Ball).
 - **Modo de demonstração no Jujutsu Kaisen** quando a API não responde.
 - **Layout responsivo** com Tailwind CSS, sem overflow horizontal em desktop, tablet e mobile.
 - **Acessibilidade básica**: navegação por teclado, foco visível, `aria-current`, `role="status"`/`role="alert"` e link de salto na home.
@@ -79,7 +80,7 @@ Além das aplicações individuais, o repositório possui uma página principal 
 
 ### 🧯 Tratamento de erros e imagens
 
-Os seis projetos compartilham o mesmo contrato de estados, sem unificar os normalizadores de dados:
+Os sete projetos compartilham o mesmo contrato de estados, sem unificar os normalizadores de dados:
 
 - **Carregamento** com `role="status"`, `aria-live` e `aria-busy` no container.
 - **Timeout** via `AbortController`.
@@ -132,6 +133,13 @@ Cada projeto tem um README próprio com os detalhes da sua integração. O Jujut
 |---|
 | ![Marvel Universe](./docs/screenshots/marvel-universe-grid.png) |
 | 269 heróis e vilões da Marvel |
+
+### Omnitrix Database
+
+| Omnitrix Database |
+|---|
+| ![Omnitrix Database](./docs/screenshots/omnitrix-db-search.png) |
+| Busca por “Heatblast” · 10 resultados por página |
 
 ---
 
@@ -200,6 +208,7 @@ As seguintes tecnologias e ferramentas são utilizadas no desenvolvimento do Fet
 - [Rick and Morty API](https://rickandmortyapi.com/)
 - **DC Universe:** [Superhero API (akabab)](https://github.com/akabab/superhero-api)
 - **Marvel Universe:** [Superhero API (akabab)](https://github.com/akabab/superhero-api)
+- **Omnitrix Database:** [Ben 10 Fandom API](https://ben10.fandom.com/api.php)
 
 *Os serviços externos podem sofrer alterações, ficar indisponíveis ou modificar seus endpoints. Os links acima servem como referências para as APIs e podem não corresponder exatamente às versões utilizadas originalmente em cada projeto.*
 
@@ -264,6 +273,11 @@ Fetch.Lab/
 │   ├── script.js
 │   └── assets/img/
 ├── marvel-universe/
+│   ├── index.html
+│   ├── README.md
+│   ├── script.js
+│   └── assets/img/
+├── omnitrix-db/
 │   ├── index.html
 │   ├── README.md
 │   ├── script.js
