@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth motion-reduce:scroll-auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Catálogo de heróis e vilões da Marvel Comics consumindo a Superhero API com JavaScript Vanilla." />
+  <title>Marvel Universe · Heróis e Vilões</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/img/marvel-favicon.svg" />
+
+  <!-- Tailwind CSS via Play CDN -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#0a0a0a",
+            surface: "#151515",
+            card: "#1d1d1d",
+            line: "#3a2325",
+            fg: "#ffffff",
+            muted: "#b3b3b3",
+            marvel: "#e62429",
+            "marvel-dark": "#b0151a",
+            gold: "#ffd700"
+          },
+          fontFamily: {
+            sans: ["system-ui", "-apple-system", "Segoe UI", "sans-serif"]
+          },
+          boxShadow: {
+            glow: "0 0 22px rgba(230,36,41,0.35)",
+            "glow-lg": "0 0 32px rgba(230,36,41,0.55)"
+          },
+          backgroundImage: {
+            hero: "radial-gradient(circle at 18% 20%, rgba(230,36,41,0.28), transparent 45%), radial-gradient(circle at 82% 80%, rgba(255,255,255,0.08), transparent 45%)"
+          }
+        }
+      }
+    };
+  </script>
+
+  <script src="./script.js" defer></script>
+</head>
+<body class="flex min-h-screen flex-col bg-gradient-to-b from-ink via-ink to-black font-sans text-[16px] leading-[1.6] text-fg antialiased">
+
+  <header class="sticky top-0 z-40 border-b border-line bg-ink/90 backdrop-blur-[10px]">
+    <div class="mx-auto flex min-h-[72px] w-full max-w-[1300px] items-center justify-between gap-4 px-4 py-3 sm:px-6">
+      <a href="../index.html" class="inline-flex min-h-[40px] items-center gap-2 rounded px-2 font-semibold text-muted transition hover:text-marvel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-ink">
+        <span aria-hidden="true">←</span> Fetch.Lab
+      </a>
+      <nav aria-label="Navegação principal" class="flex items-center gap-4">
+        <a href="#personagens" class="inline-flex min-h-[40px] items-center rounded px-2 text-[0.9rem] font-semibold text-muted transition hover:text-marvel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-ink">Personagens</a>
+        <a href="https://github.com/Dferreiraz" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[40px] items-center rounded px-2 text-[0.9rem] font-semibold text-muted transition hover:text-marvel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-ink">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="relative overflow-hidden border-b border-line bg-hero px-4 py-14 text-center sm:py-16">
+    <div class="mx-auto flex w-full max-w-[900px] flex-col items-center gap-5">
+      <img src="./assets/img/marvel-logo.svg" alt="Logo Marvel Comics" class="h-auto w-full max-w-[260px] drop-shadow-[0_0_18px_rgba(230,36,41,0.45)]" />
+      <h1 class="text-[36px] font-extrabold leading-[1.1] tracking-[-0.02em] sm:text-[48px]">Marvel Universe</h1>
+      <p class="max-w-[620px] text-[17px] text-muted">Heróis e vilões da Marvel Comics</p>
+      <span id="hero-count" class="inline-flex items-center rounded-full border border-marvel/40 bg-marvel/10 px-4 py-2 text-[0.85rem] font-semibold text-marvel">
+        Catálogo Marvel Comics
+      </span>
+    </div>
+  </section>
+
+  <main id="personagens" class="flex-1 scroll-mt-6">
+    <div class="mx-auto w-full max-w-[1300px] px-4 py-12 sm:px-6">
+      <h2 class="mb-2 text-[1.75rem] font-bold leading-[1.15]">Catálogo de personagens</h2>
+      <p class="mb-10 max-w-[720px] text-[0.95rem] text-muted">Somente personagens publicados pela Marvel Comics, ordenados alfabeticamente.</p>
+
+      <div id="cards-grid" class="grid w-full auto-rows-max grid-cols-1 gap-4 min-[480px]:grid-cols-2 sm:grid-cols-3 sm:gap-6 lg:grid-cols-[repeat(auto-fit,minmax(250px,1fr))] lg:gap-8">
+        <noscript>
+          <p class="col-span-full text-center text-muted">Este projeto precisa de JavaScript habilitado para carregar os personagens da API.</p>
+        </noscript>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-line bg-surface px-4 py-8 text-center text-[0.9rem] text-muted">
+    <nav aria-label="Projetos do laboratório" class="mb-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 font-semibold">
+      <a href="../index.html" class="inline-flex min-h-[32px] items-center px-1 text-muted transition hover:text-marvel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-surface">Início</a>
+      <span class="text-line" aria-hidden="true">·</span>
+      <a href="../naruto/index.html" class="inline-flex min-h-[32px] items-center px-1 text-muted transition hover:text-marvel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-surface">Naruto</a>
+      <span class="text-line" aria-hidden="true">·</span>
+      <a href="../jujutsukaisen/index.html" class="inline-flex min-h-[32px] items-center px-1 text-muted transition hover:text-marvel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-surface">Jujutsu Kaisen</a>
+      <span class="text-line" aria-hidden="true">·</span>
+      <a href="../rickandmorty/index.html" class="inline-flex min-h-[32px] items-center px-1 text-muted transition hover:text-marvel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-surface">Rick and Morty</a>
+      <span class="text-line" aria-hidden="true">·</span>
+      <a href="../dragonball/index.html" class="inline-flex min-h-[32px] items-center px-1 text-muted transition hover:text-marvel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-surface">Dragon Ball</a>
+      <span class="text-line" aria-hidden="true">·</span>
+      <a href="../dc-universe/index.html" class="inline-flex min-h-[32px] items-center px-1 text-muted transition hover:text-marvel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-surface">DC Universe</a>
+      <span class="text-line" aria-hidden="true">·</span>
+      <a href="./index.html" aria-current="page" class="inline-flex min-h-[32px] items-center px-1 text-marvel">Marvel Universe</a>
+    </nav>
+    <p class="mb-2">
+      Desenvolvido com <span class="font-semibold text-marvel">Fetch API</span> ·
+      <a href="https://akabab.github.io/superhero-api/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[32px] items-center px-1 font-semibold text-fg underline decoration-marvel/60 underline-offset-4 transition hover:text-marvel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-surface">Superhero API (akabab)</a>
+    </p>
+    <p>Feito por <span class="font-semibold text-gold">Davi Ferreira</span> 🕷️</p>
+  </footer>
+
+</body>
+</html>
