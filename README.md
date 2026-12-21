@@ -1,8 +1,4 @@
-# Fetch.Lab
-
-<h1 align="center">
-  🌐 Fetch.Lab
-</h1>
+# 🌐 Fetch.Lab
 
 <p align="center">
   <strong>Laboratório de Consumo de APIs REST com JavaScript</strong><br>
@@ -228,26 +224,37 @@ Fetch.Lab/
 │
 ├── index.html
 ├── README.md
-│
-├── naruto/
+├── LICENSE
+├── .gitignore
+├── docs/
+│   └── screenshots/
+│       ├── home-desktop.png
+│       ├── dragonball-grid.png
+│       ├── dragonball-fallback.png
+│       ├── jujutsukaisen-demo.png
+│       ├── jujutsukaisen-error-retry.png
+│       ├── naruto-grid.png
+│       └── rickandmorty-grid.png
+├── dragonball/
 │   ├── index.html
+│   ├── README.md
 │   ├── script.js
-│   └── assets/
-│
+│   └── assets/img/
 ├── jujutsukaisen/
 │   ├── index.html
+│   ├── README.md
 │   ├── script.js
-│   └── assets/
-│
-├── rickandmorty/
+│   └── assets/img/
+├── naruto/
 │   ├── index.html
+│   ├── README.md
 │   ├── script.js
-│   └── assets/
-│
-└── dragonball/
+│   └── assets/img/
+└── rickandmorty/
     ├── index.html
+    ├── README.md
     ├── script.js
-    └── assets/
+    └── assets/img/
 ```
 
 A estrutura é **Tailwind-only**: não há folhas de estilo próprias. Cada `index.html` carrega o Tailwind Play CDN e declara um `tailwind.config` inline com as cores, famílias tipográficas, sombras e animações da sua identidade. O restante da apresentação usa utilities diretamente nas classes dos elementos.
