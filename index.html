@@ -24,7 +24,11 @@
                         naruto: "#ff6a13",
                         jjk: "#8b2fd1",
                         rm: "#11b0c8",
-                        db: "#ffcc00"
+                        db: "#ffcc00",
+                        dc: "#0074e4",
+                        marvel: "#e62429",
+                        omni: "#00ff00",
+                        beyblade: "#0055a4"
                     },
                     fontFamily: {
                         sans: ["system-ui", "-apple-system", "sans-serif"]
@@ -91,7 +95,7 @@
         </div>
     </header>
 
-    <main id="projetos" class="mx-auto w-full max-w-[1160px] flex-1 scroll-mt-6 px-6">
+    <main id="projetos" class="mx-auto w-full max-w-[1160px] flex-1 scroll-mt-6 px-6 pb-20">
         <h2 class="mb-10 inline-block border-b-[3px] border-transparent pb-3 text-[1.75rem] font-bold [border-image:linear-gradient(135deg,#ff6a13_0%,#8b2fd1_50%,#11b0c8_100%)_1]">Projetos do Laboratório</h2>
 
         <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
@@ -126,6 +130,42 @@
                 <img src="./dragonball/assets/img/dragon-ball-z-logo.svg" alt="Dragon Ball Z" class="mb-4 max-h-[180px] w-full object-contain">
                 <p class="mb-6 flex-1 text-[0.95rem] text-muted">Requisição GET, renderização de listas e cards de personagens com a Dragon Ball API.</p>
                 <a href="./dragonball/index.html" class="inline-flex items-center justify-center gap-2 rounded-md bg-db px-4 py-3 font-semibold text-ink transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-db focus-visible:ring-offset-2 focus-visible:ring-offset-card">
+                    Acessar Projeto
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                </a>
+            </article>
+
+            <article class="relative flex flex-col overflow-hidden rounded-[14px] border border-line bg-card p-6 transition duration-200 before:absolute before:inset-x-0 before:top-0 before:h-1 before:bg-dc before:content-[''] hover:-translate-y-1 hover:border-dc hover:shadow-[0_10px_25px_-5px_rgba(0,116,228,0.25)]">
+                <img src="./dc-universe/assets/img/dc-logo.png" alt="DC Universe" class="mb-4 max-h-[180px] w-full object-contain">
+                <p class="mb-6 flex-1 text-[0.95rem] text-muted">Heróis e vilões da DC Comics com filtragem e ordenação.</p>
+                <a href="./dc-universe/index.html" class="inline-flex items-center justify-center gap-2 rounded-md bg-dc px-4 py-3 font-semibold text-white transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dc focus-visible:ring-offset-2 focus-visible:ring-offset-card">
+                    Acessar Projeto
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                </a>
+            </article>
+
+            <article class="relative flex flex-col overflow-hidden rounded-[14px] border border-line bg-card p-6 transition duration-200 before:absolute before:inset-x-0 before:top-0 before:h-1 before:bg-marvel before:content-[''] hover:-translate-y-1 hover:border-marvel hover:shadow-[0_10px_25px_-5px_rgba(230,36,41,0.25)]">
+                <img src="./marvel-universe/assets/img/marvel-logo.svg" alt="Marvel Universe" class="mb-4 max-h-[180px] w-full object-contain">
+                <p class="mb-6 flex-1 text-[0.95rem] text-muted">Heróis e vilões da Marvel Comics com filtragem e ordenação.</p>
+                <a href="./marvel-universe/index.html" class="inline-flex items-center justify-center gap-2 rounded-md bg-marvel px-4 py-3 font-semibold text-white transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-marvel focus-visible:ring-offset-2 focus-visible:ring-offset-card">
+                    Acessar Projeto
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                </a>
+            </article>
+
+            <article class="relative flex flex-col overflow-hidden rounded-[14px] border border-line bg-card p-6 transition duration-200 before:absolute before:inset-x-0 before:top-0 before:h-1 before:bg-omni before:content-[''] hover:-translate-y-1 hover:border-omni hover:shadow-[0_10px_25px_-5px_rgba(0,255,0,0.25)]">
+                <img src="./omnitrix-db/assets/img/ben10-logo.svg" alt="Omnitrix Database" class="mb-4 max-h-[180px] w-full object-contain">
+                <p class="mb-6 flex-1 text-[0.95rem] text-muted">Busca textual e paginação na Ben 10 Wiki com a Fandom API.</p>
+                <a href="./omnitrix-db/index.html" class="inline-flex items-center justify-center gap-2 rounded-md bg-omni px-4 py-3 font-semibold text-black transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-omni focus-visible:ring-offset-2 focus-visible:ring-offset-card">
+                    Acessar Projeto
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                </a>
+            </article>
+
+            <article class="relative flex flex-col overflow-hidden rounded-[14px] border border-line bg-card p-6 transition duration-200 before:absolute before:inset-x-0 before:top-0 before:h-1 before:bg-beyblade before:content-[''] hover:-translate-y-1 hover:border-beyblade hover:shadow-[0_10px_25px_-5px_rgba(0,85,164,0.35)]">
+                <img src="./beyblade-db/assets/img/beyblade-logo.svg" alt="Beyblade Database" class="mb-4 max-h-[180px] w-full object-contain">
+                <p class="mb-6 flex-1 text-[0.95rem] text-muted">Busca textual e paginação na Beyblade Wiki com a Fandom API.</p>
+                <a href="./beyblade-db/index.html" class="inline-flex items-center justify-center gap-2 rounded-md bg-beyblade px-4 py-3 font-semibold text-white transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-beyblade focus-visible:ring-offset-2 focus-visible:ring-offset-card">
                     Acessar Projeto
                     <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
                 </a>
