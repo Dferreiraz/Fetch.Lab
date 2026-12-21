@@ -113,7 +113,7 @@ O botão “Tentar novamente” aparece nos estados de erro; no modo demonstraç
 ```text
 jujutsukaisen/
 ├── index.html      # marcação, Tailwind e tema
-├── scripts.js      # requisição, estados, cards e modo demonstração
+├── script.js      # requisição, estados, cards e modo demonstração
 ├── README.md
 └── assets/img/     # logos e favicon
 ```

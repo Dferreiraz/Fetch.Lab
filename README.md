@@ -231,12 +231,12 @@ Fetch.Lab/
 │
 ├── naruto/
 │   ├── index.html
-│   ├── scripts.js
+│   ├── script.js
 │   └── assets/
 │
 ├── jujutsukaisen/
 │   ├── index.html
-│   ├── scripts.js
+│   ├── script.js
 │   └── assets/
 │
 ├── rickandmorty/
@@ -252,7 +252,7 @@ Fetch.Lab/
 
 A estrutura é **Tailwind-only**: não há folhas de estilo próprias. Cada `index.html` carrega o Tailwind Play CDN e declara um `tailwind.config` inline com as cores, famílias tipográficas, sombras e animações da sua identidade. O restante da apresentação usa utilities diretamente nas classes dos elementos.
 
-O JavaScript permanece em arquivos separados (`scripts.js` / `script.js`) e cuida apenas de dados, eventos e renderização — os cards criados dinamicamente recebem classes Tailwind no próprio `innerHTML`.
+O JavaScript permanece em arquivos separados (`script.js`) e cuida apenas de dados, eventos e renderização — os cards criados dinamicamente recebem classes Tailwind no próprio `innerHTML`.
 
 Essa estrutura permite desenvolver, testar e evoluir cada projeto de forma independente dentro do mesmo repositório.
 
