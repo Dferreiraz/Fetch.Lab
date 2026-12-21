@@ -53,7 +53,7 @@ A proposta é avançar dos fundamentos da lógica de programação para aplicaç
 
 ## 🚀 Projetos
 
-O laboratório reúne quatro aplicações independentes, cada uma utilizando uma API temática para praticar diferentes aspectos do desenvolvimento Front-End.
+O laboratório reúne cinco aplicações independentes, cada uma utilizando uma API temática para praticar diferentes aspectos do desenvolvimento Front-End.
 
 | Projeto | API utilizada | Conceitos principais | Acessar |
 |---|---|---|---|
@@ -61,15 +61,16 @@ O laboratório reúne quatro aplicações independentes, cada uma utilizando uma
 | **Jujutsu Kaisen** | Jikan API | Manipulação de arrays, estados de carregamento e modo de demonstração. | [Abrir projeto](./jujutsukaisen/) |
 | **Naruto** | Dattebayo API | Consumo de endpoints, normalização de imagens e campos nulos. | [Abrir projeto](./naruto/) |
 | **Rick and Morty** | Rick and Morty API | Manipulação de objetos aninhados e tratamento de campos ausentes. | [Abrir projeto](./rickandmorty/) |
+| **DC Universe** | Superhero API (DC Comics) | Filtragem, ordenação e renderização de mais de 150 personagens DC. | [Abrir projeto](./dc-universe/) |
 
 Além das aplicações individuais, o repositório possui uma página principal que reúne os projetos em cards temáticos, facilitando a navegação pelo laboratório.
 
 ### ⚙️ Funcionalidades principais
 
-- **Cinco páginas independentes** (home + quatro projetos) com URLs próprias e navegação entre elas.
+- **Seis páginas independentes** (home + cinco projetos) com URLs próprias e navegação entre elas.
 - **Consumo de APIs REST** com `fetch`, `async/await` e renderização dinâmica de cards.
 - **Estados de carregamento, erro, vazio e nova tentativa** em todos os projetos.
-- **Timeout explícito** para evitar espera indefinida (12 s em Naruto, Jujutsu Kaisen e Rick and Morty; 15 s em Dragon Ball).
+- **Timeout explícito** para evitar espera indefinida (12 s em Naruto, Jujutsu Kaisen, Rick and Morty e DC Universe; 15 s em Dragon Ball).
 - **Modo de demonstração no Jujutsu Kaisen** quando a API não responde.
 - **Layout responsivo** com Tailwind CSS, sem overflow horizontal em desktop, tablet e mobile.
 - **Acessibilidade básica**: navegação por teclado, foco visível, `aria-current`, `role="status"`/`role="alert"` e link de salto na home.
@@ -77,7 +78,7 @@ Além das aplicações individuais, o repositório possui uma página principal 
 
 ### 🧯 Tratamento de erros e imagens
 
-Os quatro projetos compartilham o mesmo contrato de estados, sem unificar os normalizadores de dados:
+Os cinco projetos compartilham o mesmo contrato de estados, sem unificar os normalizadores de dados:
 
 - **Carregamento** com `role="status"`, `aria-live` e `aria-busy` no container.
 - **Timeout** via `AbortController`.
@@ -116,6 +117,13 @@ Cada projeto tem um README próprio com os detalhes da sua integração. O Jujut
 > O modo de demonstração foi ativado automaticamente, provando que o tratamento de falhas
 > funciona em cenários reais. Os dados exibidos são fictícios, mas a interface é idêntica
 > à que seria renderizada com a API ativa.
+
+### DC Universe
+
+| DC Universe |
+|---|
+| ![DC Universe](./docs/screenshots/dc-universe-grid.png) |
+| 155 heróis e vilões da DC |
 
 ---
 
@@ -182,6 +190,7 @@ As seguintes tecnologias e ferramentas são utilizadas no desenvolvimento do Fet
 - **Jujutsu Kaisen:** [Jikan API](https://api.jikan.moe/v4/anime/40748/characters)
 - **Naruto:** [Dattebayo API](https://dattebayo-api.onrender.com/characters)
 - [Rick and Morty API](https://rickandmortyapi.com/)
+- **DC Universe:** [Superhero API (akabab)](https://github.com/akabab/superhero-api)
 
 *Os serviços externos podem sofrer alterações, ficar indisponíveis ou modificar seus endpoints. Os links acima servem como referências para as APIs e podem não corresponder exatamente às versões utilizadas originalmente em cada projeto.*
 
@@ -236,6 +245,11 @@ Fetch.Lab/
 │       ├── naruto-grid.png
 │       └── rickandmorty-grid.png
 ├── dragonball/
+│   ├── index.html
+│   ├── README.md
+│   ├── script.js
+│   └── assets/img/
+├── dc-universe/
 │   ├── index.html
 │   ├── README.md
 │   ├── script.js
