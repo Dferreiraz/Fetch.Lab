@@ -4,6 +4,8 @@
 
 Aplicação Front-End que explora personagens do universo Naruto com a Dattebayo API, praticando requisições HTTP, normalização de dados e renderização dinâmica de cards.
 
+![Naruto Grid](../docs/screenshots/naruto-grid.png)
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)

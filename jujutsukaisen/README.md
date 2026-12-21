@@ -4,6 +4,10 @@
 
 Aplicação Front-End que explora os personagens de Jujutsu Kaisen com a Jikan API, praticando requisições HTTP, JavaScript assíncrono, manipulação do DOM e tratamento de indisponibilidade da API.
 
+![Jujutsu Kaisen Demo](../docs/screenshots/jujutsukaisen-demo.png)
+
+> **Nota:** A API original saiu do ar. O modo de demonstração foi ativado automaticamente.
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
